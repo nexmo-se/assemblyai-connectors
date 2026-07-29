@@ -23,7 +23,7 @@ Speech transcripts are directly posted via webhooks to the URL specified by the 
 Sign up with or log in to [AssemblyAI](https://assemblyai.com/).</br>
 
 Create or use an existing AssemblyAI API key,
-take note of it (as it will be needed as **`AssemblyAI_API_KEY`** in the next section).</br>
+take note of it (as it will be needed as **`ASSEMBLYAI_API_KEY`** in the next section).</br>
 
 ### Local deployment
 
