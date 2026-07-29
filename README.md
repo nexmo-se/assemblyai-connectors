@@ -60,7 +60,7 @@ npm install
 
 Launch the application:<br>
 ```bash
-node AssemblyAI-connector-native-ws
+node assemblyai-stt-connector
 ```
 
 Default local (not public!) of this application server `port` is: 8000.
