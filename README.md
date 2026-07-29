@@ -1,6 +1,6 @@
-# AssemblyAI ASR Connector - Direct WebSocket Real-Time Audio Streaming
+# AssemblyAI ASR Connector - WebSocket Real-Time Audio Streaming
 
-You can use this Connector code to send audio from a Vonage API voice call or video call to AssemblyAI Automatic Speech Recognition (ASR) engine for real-time transcription via WebSocket direct connection.
+You can use this Connector code to send audio from a Vonage API voice call or video call to AssemblyAI Automatic Speech Recognition (ASR) engine for real-time transcription via a WebSocket connection.
 
 ## About this Connector code
 
