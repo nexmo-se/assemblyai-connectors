@@ -264,7 +264,6 @@ app.ws('/socket', async (ws, req) => {
     
     } else {
 
-      // to be optimized
       const packet = Buffer.isBuffer(msg) ? msg : Buffer.from(msg);
 
       packetBuffer.push(packet);
