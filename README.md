@@ -4,7 +4,7 @@ You can use this Connector code to send audio from a Vonage API voice call or vi
 
 ## About this Connector code
 
-This connector makes use of the WebSockets feature of [Vonage Voice API](https://developer.vonage.com/en/voice/voice-api/concepts/websockets) or [Vonage Video API](https://tokbox.com/developer/guides/audio-connector/) 
+This connector makes use of the WebSockets feature of [Vonage Voice API](https://developer.vonage.com/en/voice/voice-api/concepts/websockets) or [Vonage Video API](https://developer.vonage.com/en/video/guides/audio-connector) 
 
 When a voice call is established, the peer Voice API application triggers a WebSocket connection to this Connector then streams the audio from the voice call in real time. 
 
