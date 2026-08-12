@@ -75,7 +75,7 @@ Instead of using the sample Voice API application, you may instead update and us
 
 ### Video API application
 
-You may connect Video clients through the Vonage Video API platform's [Audio Connector] (https://developer.vonage.com/en/video/guides/audio-connector?source=video)
+You may connect Video clients through the Vonage Video API platform's [Audio Connector](https://developer.vonage.com/en/video/guides/audio-connector).
 
 
 
