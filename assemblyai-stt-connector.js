@@ -273,10 +273,9 @@ app.ws('/socket', async (ws, req) => {
       // debug
       // console.log(`Buffered packets ${packetBuffer.length}/3`)
 
-      // Flush buffer when it reaches BUFFER_SIZE
+      // Flush buffer when it received 3 packets of audio
       if (packetBuffer.length >= 3) {
       
-        // flushBuffer();
         const batch = packetBuffer.splice(0, 3);
 
         const combined = Buffer.concat(batch);
